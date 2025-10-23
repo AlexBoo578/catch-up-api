@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "/KJR11NyzRA=",
+  "success": true,
+  "projectFilePath": "/Users/alumnos/development/2520/1ASI0730/7454/catch-up-platform/CatchUpPlatform.API/CatchUpPlatform.API.csproj",
+  "expectedPackageFiles": [
+    "/Users/alumnos/.nuget/packages/microsoft.aspnetcore.openapi/9.0.2/microsoft.aspnetcore.openapi.9.0.2.nupkg.sha512",
+    "/Users/alumnos/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
